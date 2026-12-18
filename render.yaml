@@ -45,10 +45,10 @@ services:
         sync: false
 
   # ---------- Website (Vite React static) ----------
+  # Static sites have no paid plan field on Render blueprints
   - type: web
     name: dobby-player-web
     runtime: static
-    plan: free
     rootDir: website
     buildCommand: npm install && npm run build
     staticPublishPath: dist

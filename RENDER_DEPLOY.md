@@ -39,19 +39,19 @@ Env vars: `NODE_ENV=production`, `JWT_SECRET=<random>`, optional `TMDB_API_KEY`,
 | Build | `npm install && npm run build` |
 | Publish | `dist` |
 
-Env var (build-time):
+Env var (build-time) — already set in `render.yaml`:
 
 ```text
 VITE_API_BASE_URL=https://dobby-player-api.onrender.com/api
 ```
 
-(Use your real API URL from Render.)
+(If Render assigns a different API hostname, update this env on the web service and redeploy.)
 
 ## 3. After deploy
 
-1. Wait for API to show **Live**
-2. Set `VITE_API_BASE_URL` on the static site → **Clear build cache & deploy**
-3. Open the web URL → Search free movies / watch / Cast TV
+1. Wait for API and web to show **Live**
+2. Open the web URL → Search free movies / watch / Cast TV
+3. Optional: add `TMDB_API_KEY` / `YOUTUBE_API_KEY` on the API service for richer search
 
 ## Notes
 
